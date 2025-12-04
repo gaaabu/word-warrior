@@ -33,6 +33,6 @@ This game was built collaboratively.
 * **Scratch** - Block-based visual programming language.
 
 ## 📥 How to Run This Project
-1.  Download the Word.Warrior.html
+1.  Download the WordWarrior.html
 2.  Click the WordWarrior.html file
 3.  Run with your preferred browser.
